@@ -1,0 +1,1800 @@
+[
+    {
+        "id": "0ad13d8b2f2c6971",
+        "type": "tab",
+        "label": "Carrinho Node-Red",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "5f81c6c2d37ce868",
+        "type": "tab",
+        "label": "Carrinho - Fluxos",
+        "disabled": false,
+        "info": "Fluxos 1 a 4 do relatório técnico + simulador de testes."
+    },
+    {
+        "id": "438502246540a176",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "broker.hivemq.com",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "a73448d22ad353f5",
+        "type": "ui_tab",
+        "name": "Sala inteligente",
+        "icon": "dashboard",
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "0d8adbe697f1e981",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-light",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#0094CE",
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#fafafa",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#1bbfff",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#0094ce",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "d38502a11cad7c90",
+        "type": "ui_group",
+        "name": "Default",
+        "tab": "a73448d22ad353f5",
+        "order": 1,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "2ee0cd6ed980dacb",
+        "type": "mqtt-broker",
+        "name": "MQTT Frente",
+        "broker": "10.148.128.178",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "c2bf91e6bb55dccb",
+        "type": "mqtt-broker",
+        "name": "Broker",
+        "broker": "10.148.128.178",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "df7bdc6aeb9410f3",
+        "type": "mqtt-broker",
+        "name": "Mosquitto",
+        "broker": "localhost",
+        "port": "1883",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "68bd80e4178a383c",
+        "type": "ui_tab",
+        "name": "Carrinho",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "78f5142862018976",
+        "type": "ui_tab",
+        "name": "Carrinho",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "ba3a251b255bbc9a",
+        "type": "ui_tab",
+        "name": "Carrinho",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "129433ee23a1ef7c",
+        "type": "ui_group",
+        "name": "Controle",
+        "tab": "68bd80e4178a383c",
+        "order": 1,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "5be149d54a553327",
+        "type": "ui_group",
+        "name": "Sensores",
+        "tab": "68bd80e4178a383c",
+        "order": 2,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "3d808468ed3776d7",
+        "type": "ui_group",
+        "name": "Configuração",
+        "tab": "68bd80e4178a383c",
+        "order": 3,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "eb28596ac729d4b4",
+        "type": "ui_group",
+        "name": "Histórico",
+        "tab": "68bd80e4178a383c",
+        "order": 4,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "9156fc0e8a46c50c",
+        "type": "ui_group",
+        "name": "Controle",
+        "tab": "68bd80e4178a383c",
+        "order": 1,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "c1a4a3d919a0a202",
+        "type": "ui_group",
+        "name": "Sensores",
+        "tab": "68bd80e4178a383c",
+        "order": 2,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "1b5f3e39d414846f",
+        "type": "ui_group",
+        "name": "Configuração",
+        "tab": "68bd80e4178a383c",
+        "order": 3,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "be14dec722c914ac",
+        "type": "ui_group",
+        "name": "Histórico",
+        "tab": "68bd80e4178a383c",
+        "order": 4,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "0300d38de82a7850",
+        "type": "ui_group",
+        "name": "Controle",
+        "tab": "68bd80e4178a383c",
+        "order": 1,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "e0c0e0949979ddb8",
+        "type": "ui_group",
+        "name": "Sensores",
+        "tab": "68bd80e4178a383c",
+        "order": 2,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "42e28fdf420ae885",
+        "type": "ui_group",
+        "name": "Configuração",
+        "tab": "68bd80e4178a383c",
+        "order": 3,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "0a540d130b501967",
+        "type": "ui_group",
+        "name": "Histórico",
+        "tab": "68bd80e4178a383c",
+        "order": 4,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "d338a68fbd2d3fda",
+        "type": "sqlitedb",
+        "db": "carrinho.db",
+        "mode": "RWC"
+    },
+    {
+        "id": "f530a02d1dc566a0",
+        "type": "sqlitedb",
+        "db": "carrinho.db",
+        "mode": "RWC"
+    },
+    {
+        "id": "967369098a7e0ff1",
+        "type": "sqlitedb",
+        "db": "C:\\Users\\036is\\carrinho.db",
+        "mode": "RWC"
+    },
+    {
+        "id": "44faaa82481c34d5",
+        "type": "mqtt-broker",
+        "name": "Mosquitto",
+        "broker": "localhost",
+        "port": "1883",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "5c694009d639cda6",
+        "type": "sqlitedb",
+        "db": "carrinho.db",
+        "mode": "RWC"
+    },
+    {
+        "id": "cbf05e927c61d2f8",
+        "type": "ui_tab",
+        "name": "Carrinho",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "2069d8dfa60997fe",
+        "type": "ui_tab",
+        "name": "Carrinho",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "9af1375fa0aa881a",
+        "type": "ui_tab",
+        "name": "Carrinho",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "63a34443c27016be",
+        "type": "ui_group",
+        "name": "Controle",
+        "tab": "cbf05e927c61d2f8",
+        "order": 1,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "7671da2bb4a30ed5",
+        "type": "ui_group",
+        "name": "Sensores",
+        "tab": "cbf05e927c61d2f8",
+        "order": 2,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "b9538319cd3dc75b",
+        "type": "ui_group",
+        "name": "Configuração",
+        "tab": "cbf05e927c61d2f8",
+        "order": 3,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "69039be7d3073f2a",
+        "type": "ui_group",
+        "name": "Histórico",
+        "tab": "cbf05e927c61d2f8",
+        "order": 4,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "3a70f586d45a1443",
+        "type": "ui_group",
+        "name": "Controle",
+        "tab": "cbf05e927c61d2f8",
+        "order": 1,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "cd3b4c161756f82b",
+        "type": "ui_group",
+        "name": "Sensores",
+        "tab": "cbf05e927c61d2f8",
+        "order": 2,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "c900cae3547d503b",
+        "type": "ui_group",
+        "name": "Configuração",
+        "tab": "cbf05e927c61d2f8",
+        "order": 3,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "6b8d9715cd36cc8d",
+        "type": "ui_group",
+        "name": "Histórico",
+        "tab": "cbf05e927c61d2f8",
+        "order": 4,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "9b7a956b1d8513fb",
+        "type": "ui_group",
+        "name": "Controle",
+        "tab": "cbf05e927c61d2f8",
+        "order": 1,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "55dee72c12e330a3",
+        "type": "ui_group",
+        "name": "Sensores",
+        "tab": "cbf05e927c61d2f8",
+        "order": 2,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "8b1fe0bfd471b4b7",
+        "type": "ui_group",
+        "name": "Configuração",
+        "tab": "cbf05e927c61d2f8",
+        "order": 3,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "0118912e8cab9e25",
+        "type": "ui_group",
+        "name": "Histórico",
+        "tab": "cbf05e927c61d2f8",
+        "order": 4,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "ff0f3ae49f3f7bd3",
+        "type": "sqlite",
+        "z": "0ad13d8b2f2c6971",
+        "mydb": "967369098a7e0ff1",
+        "sqlquery": "batch",
+        "sql": "   CREATE TABLE IF NOT EXISTS leituras (\n     id INTEGER PRIMARY KEY AUTOINCREMENT,\n     tipo TEXT,\n     valor TEXT,\n     data_hora DATETIME DEFAULT CURRENT_TIMESTAMP\n   );",
+        "name": "Banco de Dados",
+        "x": 590,
+        "y": 180,
+        "wires": [
+            [
+                "44317603d0d629f8"
+            ]
+        ]
+    },
+    {
+        "id": "6a64720b937494dd",
+        "type": "inject",
+        "z": "0ad13d8b2f2c6971",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "str",
+        "x": 150,
+        "y": 180,
+        "wires": [
+            [
+                "c01e23e32c04585e"
+            ]
+        ]
+    },
+    {
+        "id": "c01e23e32c04585e",
+        "type": "function",
+        "z": "0ad13d8b2f2c6971",
+        "name": "function 1",
+        "func": "return [[\n    { topic: \"CREATE TABLE IF NOT EXISTS leitura_distancia (id INTEGER PRIMARY KEY AUTOINCREMENT, ts TEXT, distancia_cm REAL, angulo_servo REAL, ir_esq INTEGER, ir_dir INTEGER)\" },\n    { topic: \"CREATE TABLE IF NOT EXISTS estado_carrinho (id INTEGER PRIMARY KEY AUTOINCREMENT, ts TEXT, estado TEXT, velocidade REAL, rssi INTEGER, conexao TEXT)\" },\n    { topic: \"CREATE TABLE IF NOT EXISTS ocorrencia_obstaculo (id INTEGER PRIMARY KEY AUTOINCREMENT, ts TEXT, sensor TEXT, distancia_cm REAL, angulo_servo REAL, acao_tomada TEXT, cmd_id TEXT)\" },\n    { topic: `CREATE TABLE IF NOT EXISTS comando (\n        id INTEGER PRIMARY KEY AUTOINCREMENT,\n        cmd_id INTEGER NOT NULL UNIQUE,\n        ts TEXT NOT NULL,\n        acao TEXT NOT NULL CHECK (acao IN ('frente','tras','esquerda','direita','parar')),\n        velocidade INTEGER,\n        origem TEXT NOT NULL DEFAULT 'dashboard',\n        status TEXT NOT NULL DEFAULT 'enviado' CHECK (status IN ('enviado','executado','bloqueado'))\n    )` }\n]];",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 380,
+        "y": 180,
+        "wires": [
+            [
+                "ff0f3ae49f3f7bd3"
+            ]
+        ]
+    },
+    {
+        "id": "44317603d0d629f8",
+        "type": "debug",
+        "z": "0ad13d8b2f2c6971",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 680,
+        "y": 360,
+        "wires": []
+    },
+    {
+        "id": "8cf1bbffd243dc16",
+        "type": "comment",
+        "z": "5f81c6c2d37ce868",
+        "name": "FLUXO 1: comandos (botões → MQTT + banco)",
+        "info": "",
+        "x": 220,
+        "y": 40,
+        "wires": []
+    },
+    {
+        "id": "a395053080395da4",
+        "type": "ui_button",
+        "z": "5f81c6c2d37ce868",
+        "name": "",
+        "group": "63a34443c27016be",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "label": "Frente",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "payload": "frente",
+        "payloadType": "str",
+        "topic": "",
+        "topicType": "str",
+        "x": 110,
+        "y": 90,
+        "wires": [
+            [
+                "375af9d1c47e8a16"
+            ]
+        ]
+    },
+    {
+        "id": "07580bf5f98870f5",
+        "type": "ui_button",
+        "z": "5f81c6c2d37ce868",
+        "name": "",
+        "group": "63a34443c27016be",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "label": "Trás",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "payload": "tras",
+        "payloadType": "str",
+        "topic": "",
+        "topicType": "str",
+        "x": 110,
+        "y": 135,
+        "wires": [
+            [
+                "375af9d1c47e8a16"
+            ]
+        ]
+    },
+    {
+        "id": "9791888bceee861c",
+        "type": "ui_button",
+        "z": "5f81c6c2d37ce868",
+        "name": "",
+        "group": "63a34443c27016be",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "label": "Esquerda",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "payload": "esquerda",
+        "payloadType": "str",
+        "topic": "",
+        "topicType": "str",
+        "x": 110,
+        "y": 180,
+        "wires": [
+            [
+                "375af9d1c47e8a16"
+            ]
+        ]
+    },
+    {
+        "id": "390b3447e8636422",
+        "type": "ui_button",
+        "z": "5f81c6c2d37ce868",
+        "name": "",
+        "group": "63a34443c27016be",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "label": "Direita",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "payload": "direita",
+        "payloadType": "str",
+        "topic": "",
+        "topicType": "str",
+        "x": 110,
+        "y": 225,
+        "wires": [
+            [
+                "375af9d1c47e8a16"
+            ]
+        ]
+    },
+    {
+        "id": "3e6adfc4e0db5dfe",
+        "type": "ui_button",
+        "z": "5f81c6c2d37ce868",
+        "name": "",
+        "group": "63a34443c27016be",
+        "order": 5,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "label": "Parar",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "payload": "parar",
+        "payloadType": "str",
+        "topic": "",
+        "topicType": "str",
+        "x": 110,
+        "y": 270,
+        "wires": [
+            [
+                "375af9d1c47e8a16"
+            ]
+        ]
+    },
+    {
+        "id": "375af9d1c47e8a16",
+        "type": "function",
+        "z": "5f81c6c2d37ce868",
+        "name": "monta comando (id e hora)",
+        "func": "\n//Cria um função Q e transforma ela pra ser utilizada dentro de uma instrução SQL\nconst q = v => (v === null || v === undefined || (typeof v === 'number' && !isFinite(v))) ? 'NULL' : (typeof v === 'number' ? String(v) : \"'\" + String(v).replace(/'/g, \"''\") + \"'\");\n\n//Garante que o número tenha sempre dois digitos (dps vai ser utilizado na data)\nconst pad = n => String(n).padStart(2, '0');\n\n//pega a data basicamente, tendo o horário de manaus em mente\nfunction agora() {\n  const d = new Date();\n  const off = -d.getTimezoneOffset();\n  const loc = new Date(d.getTime() + off * 60000).toISOString().slice(0, -1);\n  return loc + (off >= 0 ? '+' : '-') + pad(Math.floor(Math.abs(off) / 60)) + ':' + pad(Math.abs(off) % 60);\n}\n\n//le as mensagens json\nfunction lerJson(m) {\n  let p = m.payload;\n  if (typeof p === 'string') { try { p = JSON.parse(p); } catch (e) { node.warn('JSON inválido: ' + p); return null; } }\n  return p;\n}\n\n//pega o comando do dashboard (frente, tras, etc)\nconst acao = msg.payload;\n\n//pega a velocidade do carrinho\nlet vel = flow.get('vel');\nif (vel === undefined) vel = 80;\n\nconst id = Date.now();\n\n//cria o comando e comando pro sql\nconst cmd = { payload: { id: id, acao: acao, vel: vel } };\nconst sql = { topic: \"INSERT INTO comando (cmd_id, ts, acao, velocidade, origem, status) VALUES (\" + [q(id), q(agora()), q(acao), q(vel)].join(', ') + \", 'dashboard', 'enviado')\" };\nreturn [cmd, sql];",
+        "outputs": 2,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 370,
+        "y": 160,
+        "wires": [
+            [
+                "bd4f9e9699523415"
+            ],
+            [
+                "042b2eb129479e70"
+            ]
+        ]
+    },
+    {
+        "id": "bd4f9e9699523415",
+        "type": "mqtt out",
+        "z": "5f81c6c2d37ce868",
+        "name": "carrinho/comando",
+        "topic": "carrinho/comando",
+        "qos": "1",
+        "retain": "false",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "expiry": "",
+        "broker": "44faaa82481c34d5",
+        "x": 630,
+        "y": 120,
+        "wires": []
+    },
+    {
+        "id": "042b2eb129479e70",
+        "type": "sqlite",
+        "z": "5f81c6c2d37ce868",
+        "mydb": "967369098a7e0ff1",
+        "sqlquery": "msg.topic",
+        "sql": "",
+        "name": "INSERT comando",
+        "x": 610,
+        "y": 220,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "bece2592d84fe100",
+        "type": "ui_slider",
+        "z": "5f81c6c2d37ce868",
+        "name": "",
+        "label": "Velocidade (%)",
+        "tooltip": "",
+        "group": "63a34443c27016be",
+        "order": 6,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "outs": "end",
+        "topic": "",
+        "topicType": "str",
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "className": "",
+        "x": 340,
+        "y": 320,
+        "wires": [
+            [
+                "5aa11b9d228db43f"
+            ]
+        ]
+    },
+    {
+        "id": "c0d015e994e054f9",
+        "type": "inject",
+        "z": "5f81c6c2d37ce868",
+        "name": "vel. inicial 40",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "2",
+        "topic": "",
+        "payload": "40",
+        "payloadType": "num",
+        "x": 130,
+        "y": 320,
+        "wires": [
+            [
+                "bece2592d84fe100"
+            ]
+        ]
+    },
+    {
+        "id": "5aa11b9d228db43f",
+        "type": "function",
+        "z": "5f81c6c2d37ce868",
+        "name": "guarda velocidade",
+        "func": "flow.set('vel', Number(msg.payload));\nreturn null;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 570,
+        "y": 320,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "358c24226b90eb6b",
+        "type": "comment",
+        "z": "5f81c6c2d37ce868",
+        "name": "FLUXO 2: telemetria (MQTT → gauge, gráfico e banco)",
+        "info": "",
+        "x": 230,
+        "y": 400,
+        "wires": []
+    },
+    {
+        "id": "bf3e206d91351053",
+        "type": "mqtt in",
+        "z": "5f81c6c2d37ce868",
+        "name": "",
+        "topic": "carrinho/telemetria/#",
+        "qos": "0",
+        "datatype": "auto",
+        "broker": "44faaa82481c34d5",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 160,
+        "y": 460,
+        "wires": [
+            [
+                "5a1bd10a85e65dab"
+            ]
+        ]
+    },
+    {
+        "id": "5a1bd10a85e65dab",
+        "type": "function",
+        "z": "5f81c6c2d37ce868",
+        "name": "lê JSON e carimba hora",
+        "func": "const q = v => (v === null || v === undefined || (typeof v === 'number' && !isFinite(v))) ? 'NULL' : (typeof v === 'number' ? String(v) : \"'\" + String(v).replace(/'/g, \"''\") + \"'\");\nconst pad = n => String(n).padStart(2, '0');\nfunction agora() {\n  const d = new Date();\n  const off = -d.getTimezoneOffset();\n  const loc = new Date(d.getTime() + off * 60000).toISOString().slice(0, -1);\n  return loc + (off >= 0 ? '+' : '-') + pad(Math.floor(Math.abs(off) / 60)) + ':' + pad(Math.abs(off) % 60);\n}\nfunction lerJson(m) {\n  let p = m.payload;\n  if (typeof p === 'string') { try { p = JSON.parse(p); } catch (e) { node.warn('JSON inválido: ' + p); return null; } }\n  return p;\n}\n\n//o código de cima já ta comentando em outro nó função\n\nconst p = lerJson(msg);\nif (p === null) return null;\n\n\nconst sql = { topic: \"INSERT INTO leitura_distancia (ts, distancia_cm, angulo_servo, ir_esq, ir_dir) VALUES (\" + [q(agora()), q(p.dist_cm), q(p.angulo), q(p.ir_esq), q(p.ir_dir)].join(', ') + \")\" };\nconst ui = (typeof p.dist_cm === 'number') ? { payload: p.dist_cm } : null;\nreturn [ui, sql];",
+        "outputs": 2,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 400,
+        "y": 460,
+        "wires": [
+            [
+                "17881da5d8869e1e",
+                "60dcd171936dab2f"
+            ],
+            [
+                "ce6902e873fa4450"
+            ]
+        ]
+    },
+    {
+        "id": "17881da5d8869e1e",
+        "type": "ui_gauge",
+        "z": "5f81c6c2d37ce868",
+        "name": "",
+        "group": "7671da2bb4a30ed5",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "Distância",
+        "label": "cm",
+        "format": "{{value}}",
+        "min": 0,
+        "max": 200,
+        "colors": [
+            "#ca3838",
+            "#e6e600",
+            "#00b500"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 650,
+        "y": 430,
+        "wires": []
+    },
+    {
+        "id": "60dcd171936dab2f",
+        "type": "ui_chart",
+        "z": "5f81c6c2d37ce868",
+        "name": "",
+        "group": "7671da2bb4a30ed5",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "label": "Distância (cm)",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "Sem dados",
+        "dot": false,
+        "ymin": "0",
+        "ymax": "200",
+        "removeOlder": "2",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "60",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 650,
+        "y": 475,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "ce6902e873fa4450",
+        "type": "sqlite",
+        "z": "5f81c6c2d37ce868",
+        "mydb": "967369098a7e0ff1",
+        "sqlquery": "msg.topic",
+        "sql": "",
+        "name": "INSERT leitura_distancia",
+        "x": 670,
+        "y": 525,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "3f0da122b1b1daa7",
+        "type": "comment",
+        "z": "5f81c6c2d37ce868",
+        "name": "FLUXO 3: eventos, estado, status e ack (MQTT → dashboard + banco)",
+        "info": "",
+        "x": 270,
+        "y": 600,
+        "wires": []
+    },
+    {
+        "id": "28fd562e3acf0178",
+        "type": "mqtt in",
+        "z": "5f81c6c2d37ce868",
+        "name": "",
+        "topic": "carrinho/evento/obstaculo",
+        "qos": "1",
+        "datatype": "auto",
+        "broker": "44faaa82481c34d5",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 170,
+        "y": 650,
+        "wires": [
+            [
+                "35e96cff60cf43b6"
+            ]
+        ]
+    },
+    {
+        "id": "cfbc472408ea2b33",
+        "type": "mqtt in",
+        "z": "5f81c6c2d37ce868",
+        "name": "",
+        "topic": "carrinho/estado",
+        "qos": "1",
+        "datatype": "auto",
+        "broker": "44faaa82481c34d5",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 170,
+        "y": 700,
+        "wires": [
+            [
+                "35e96cff60cf43b6"
+            ]
+        ]
+    },
+    {
+        "id": "986d43b8b84b7a3f",
+        "type": "mqtt in",
+        "z": "5f81c6c2d37ce868",
+        "name": "",
+        "topic": "carrinho/status",
+        "qos": "1",
+        "datatype": "auto",
+        "broker": "44faaa82481c34d5",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 170,
+        "y": 750,
+        "wires": [
+            [
+                "35e96cff60cf43b6"
+            ]
+        ]
+    },
+    {
+        "id": "ca11fc7cd59250c4",
+        "type": "mqtt in",
+        "z": "5f81c6c2d37ce868",
+        "name": "",
+        "topic": "carrinho/ack",
+        "qos": "1",
+        "datatype": "auto",
+        "broker": "44faaa82481c34d5",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 170,
+        "y": 800,
+        "wires": [
+            [
+                "35e96cff60cf43b6"
+            ]
+        ]
+    },
+    {
+        "id": "35e96cff60cf43b6",
+        "type": "switch",
+        "z": "5f81c6c2d37ce868",
+        "name": "por tópico",
+        "property": "topic",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "carrinho/evento/obstaculo",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "carrinho/estado",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "carrinho/status",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "carrinho/ack",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 4,
+        "x": 370,
+        "y": 710,
+        "wires": [
+            [
+                "03f54c740e46824f"
+            ],
+            [
+                "666f8a5a832d6159"
+            ],
+            [
+                "46b517aaf8ae37a9"
+            ],
+            [
+                "c554bd5af726654a"
+            ]
+        ]
+    },
+    {
+        "id": "03f54c740e46824f",
+        "type": "function",
+        "z": "5f81c6c2d37ce868",
+        "name": "prepara ocorrência",
+        "func": "const q = v => (v === null || v === undefined || (typeof v === 'number' && !isFinite(v))) ? 'NULL' : (typeof v === 'number' ? String(v) : \"'\" + String(v).replace(/'/g, \"''\") + \"'\");\nconst pad = n => String(n).padStart(2, '0');\n\nfunction agora() {\n  const d = new Date();\n  const off = -d.getTimezoneOffset();\n  const loc = new Date(d.getTime() + off * 60000).toISOString().slice(0, -1);\n  return loc + (off >= 0 ? '+' : '-') + pad(Math.floor(Math.abs(off) / 60)) + ':' + pad(Math.abs(off) % 60);\n}\n\nfunction lerJson(m) {\n  let p = m.payload;\n  if (typeof p === 'string') { try { p = JSON.parse(p); } catch (e) { node.warn('JSON inválido: ' + p); return null; } }\n  return p;\n}\n\nconst p = lerJson(msg);\nif (p === null) return null;\n\n\n\nconst sql = { topic: \"INSERT INTO ocorrencia_obstaculo (ts, sensor, distancia_cm, angulo_servo, acao_tomada, cmd_id) VALUES (\" + [q(agora()), q(p.sensor), q(p.dist_cm), q(p.angulo), q(p.acao_tomada || 'parada'), q(p.cmd_id)].join(', ') + \")\" };\nlet txt = 'Obstáculo detectado (' + p.sensor + ')';\nif (typeof p.dist_cm === 'number') txt += ' a ' + p.dist_cm + ' cm';\nreturn [{ payload: txt }, sql];",
+        "outputs": 2,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 590,
+        "y": 640,
+        "wires": [
+            [
+                "1d1527fedbe2215e"
+            ],
+            [
+                "af19431ca098320e"
+            ]
+        ]
+    },
+    {
+        "id": "666f8a5a832d6159",
+        "type": "function",
+        "z": "5f81c6c2d37ce868",
+        "name": "prepara estado",
+        "func": "const q = v => (v === null || v === undefined || (typeof v === 'number' && !isFinite(v))) ? 'NULL' : (typeof v === 'number' ? String(v) : \"'\" + String(v).replace(/'/g, \"''\") + \"'\");\nconst pad = n => String(n).padStart(2, '0');\nfunction agora() {\n  const d = new Date();\n  const off = -d.getTimezoneOffset();\n  const loc = new Date(d.getTime() + off * 60000).toISOString().slice(0, -1);\n  return loc + (off >= 0 ? '+' : '-') + pad(Math.floor(Math.abs(off) / 60)) + ':' + pad(Math.abs(off) % 60);\n}\nfunction lerJson(m) {\n  let p = m.payload;\n  if (typeof p === 'string') { try { p = JSON.parse(p); } catch (e) { node.warn('JSON inválido: ' + p); return null; } }\n  return p;\n}\nconst p = lerJson(msg);\nif (p === null) return null;\nflow.set('estado', p.estado);\nconst sql = { topic: \"INSERT INTO estado_carrinho (ts, estado, velocidade, rssi, conexao) VALUES (\" + [q(agora()), q(p.estado), q(p.vel), q(p.rssi), q(flow.get('conexao'))].join(', ') + \")\" };\nreturn [{ payload: p.estado }, sql];",
+        "outputs": 2,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 590,
+        "y": 690,
+        "wires": [
+            [
+                "a8c907d46ebda049"
+            ],
+            [
+                "af19431ca098320e"
+            ]
+        ]
+    },
+    {
+        "id": "46b517aaf8ae37a9",
+        "type": "function",
+        "z": "5f81c6c2d37ce868",
+        "name": "prepara status",
+        "func": "const q = v => (v === null || v === undefined || (typeof v === 'number' && !isFinite(v))) ? 'NULL' : (typeof v === 'number' ? String(v) : \"'\" + String(v).replace(/'/g, \"''\") + \"'\");\nconst pad = n => String(n).padStart(2, '0');\nfunction agora() {\n  const d = new Date();\n  const off = -d.getTimezoneOffset();\n  const loc = new Date(d.getTime() + off * 60000).toISOString().slice(0, -1);\n  return loc + (off >= 0 ? '+' : '-') + pad(Math.floor(Math.abs(off) / 60)) + ':' + pad(Math.abs(off) % 60);\n}\nfunction lerJson(m) {\n  let p = m.payload;\n  if (typeof p === 'string') { try { p = JSON.parse(p); } catch (e) { node.warn('JSON inválido: ' + p); return null; } }\n  return p;\n}\nconst conexao = String(msg.payload).trim();\nflow.set('conexao', conexao);\nconst estado = flow.get('estado') || 'DESCONHECIDO';\nconst sql = { topic: \"INSERT INTO estado_carrinho (ts, estado, conexao) VALUES (\" + [q(agora()), q(estado), q(conexao)].join(', ') + \")\" };\nreturn [{ payload: conexao }, sql];",
+        "outputs": 2,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 590,
+        "y": 750,
+        "wires": [
+            [
+                "1336f97aec7c553c"
+            ],
+            [
+                "af19431ca098320e"
+            ]
+        ]
+    },
+    {
+        "id": "c554bd5af726654a",
+        "type": "function",
+        "z": "5f81c6c2d37ce868",
+        "name": "prepara ack",
+        "func": "const q = v => (v === null || v === undefined || (typeof v === 'number' && !isFinite(v))) ? 'NULL' : (typeof v === 'number' ? String(v) : \"'\" + String(v).replace(/'/g, \"''\") + \"'\");\nconst pad = n => String(n).padStart(2, '0');\nfunction agora() {\n  const d = new Date();\n  const off = -d.getTimezoneOffset();\n  const loc = new Date(d.getTime() + off * 60000).toISOString().slice(0, -1);\n  return loc + (off >= 0 ? '+' : '-') + pad(Math.floor(Math.abs(off) / 60)) + ':' + pad(Math.abs(off) % 60);\n}\nfunction lerJson(m) {\n  let p = m.payload;\n  if (typeof p === 'string') { try { p = JSON.parse(p); } catch (e) { node.warn('JSON inválido: ' + p); return null; } }\n  return p;\n}\nconst p = lerJson(msg);\nif (p === null) return null;\nreturn { topic: \"UPDATE comando SET status = \" + q(p.resultado) + \" WHERE cmd_id = \" + q(p.id) };",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 590,
+        "y": 810,
+        "wires": [
+            [
+                "af19431ca098320e"
+            ]
+        ]
+    },
+    {
+        "id": "1d1527fedbe2215e",
+        "type": "ui_toast",
+        "z": "5f81c6c2d37ce868",
+        "position": "top right",
+        "displayTime": "4",
+        "highlight": "red",
+        "sendall": true,
+        "outputs": 0,
+        "ok": "OK",
+        "cancel": "",
+        "raw": false,
+        "className": "",
+        "topic": "Alerta",
+        "name": "alerta de obstáculo",
+        "x": 850,
+        "y": 610,
+        "wires": []
+    },
+    {
+        "id": "a8c907d46ebda049",
+        "type": "ui_text",
+        "z": "5f81c6c2d37ce868",
+        "group": "7671da2bb4a30ed5",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Estado",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "className": "",
+        "x": 830,
+        "y": 670,
+        "wires": []
+    },
+    {
+        "id": "1336f97aec7c553c",
+        "type": "ui_text",
+        "z": "5f81c6c2d37ce868",
+        "group": "7671da2bb4a30ed5",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Conexão",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "className": "",
+        "x": 830,
+        "y": 730,
+        "wires": []
+    },
+    {
+        "id": "af19431ca098320e",
+        "type": "sqlite",
+        "z": "5f81c6c2d37ce868",
+        "mydb": "967369098a7e0ff1",
+        "sqlquery": "msg.topic",
+        "sql": "",
+        "name": "grava no banco",
+        "x": 830,
+        "y": 810,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "4c0879007eaa2c81",
+        "type": "comment",
+        "z": "5f81c6c2d37ce868",
+        "name": "FLUXO 4: configuração e histórico",
+        "info": "",
+        "x": 190,
+        "y": 900,
+        "wires": []
+    },
+    {
+        "id": "1b3c314c35cfa9a1",
+        "type": "inject",
+        "z": "5f81c6c2d37ce868",
+        "name": "limite inicial 20",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "2",
+        "topic": "limite",
+        "payload": "20",
+        "payloadType": "num",
+        "x": 140,
+        "y": 950,
+        "wires": [
+            [
+                "02693a14a7517ca8"
+            ]
+        ]
+    },
+    {
+        "id": "02693a14a7517ca8",
+        "type": "ui_numeric",
+        "z": "5f81c6c2d37ce868",
+        "name": "",
+        "label": "Limite (cm)",
+        "tooltip": "",
+        "group": "b9538319cd3dc75b",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "wrap": false,
+        "passthru": true,
+        "topic": "limite",
+        "topicType": "str",
+        "format": "{{value}}",
+        "min": 5,
+        "max": 200,
+        "step": 1,
+        "className": "",
+        "x": 360,
+        "y": 950,
+        "wires": [
+            [
+                "740c018ad4aa06de"
+            ]
+        ]
+    },
+    {
+        "id": "3c5403f8ac1b583c",
+        "type": "ui_switch",
+        "z": "5f81c6c2d37ce868",
+        "name": "",
+        "label": "Varredura do servo",
+        "tooltip": "",
+        "group": "b9538319cd3dc75b",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "decouple": "false",
+        "topic": "varredura",
+        "topicType": "str",
+        "style": "",
+        "onvalue": "true",
+        "onvalueType": "bool",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "false",
+        "offvalueType": "bool",
+        "officon": "",
+        "offcolor": "",
+        "animate": false,
+        "className": "",
+        "x": 370,
+        "y": 1000,
+        "wires": [
+            [
+                "740c018ad4aa06de"
+            ]
+        ]
+    },
+    {
+        "id": "740c018ad4aa06de",
+        "type": "function",
+        "z": "5f81c6c2d37ce868",
+        "name": "monta config",
+        "func": "if (msg.topic === 'limite') flow.set('limite', Number(msg.payload));\nif (msg.topic === 'varredura') flow.set('varredura', msg.payload === true);\nlet limite = flow.get('limite');\nif (limite === undefined) limite = 20;\nreturn { payload: { limite_cm: limite, varredura: flow.get('varredura') === true } };",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 590,
+        "y": 975,
+        "wires": [
+            [
+                "b29e019bfb36e6d6"
+            ]
+        ]
+    },
+    {
+        "id": "b29e019bfb36e6d6",
+        "type": "mqtt out",
+        "z": "5f81c6c2d37ce868",
+        "name": "carrinho/config (retain)",
+        "topic": "carrinho/config",
+        "qos": "1",
+        "retain": "true",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "44faaa82481c34d5",
+        "x": 820,
+        "y": 975,
+        "wires": []
+    },
+    {
+        "id": "461ebd61a58a58a9",
+        "type": "ui_button",
+        "z": "5f81c6c2d37ce868",
+        "name": "",
+        "group": "69039be7d3073f2a",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "label": "Atualizar histórico",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "payload": "",
+        "payloadType": "str",
+        "topic": "",
+        "topicType": "str",
+        "x": 150,
+        "y": 1070,
+        "wires": [
+            [
+                "7b382f97ce222f73"
+            ]
+        ]
+    },
+    {
+        "id": "7b382f97ce222f73",
+        "type": "function",
+        "z": "5f81c6c2d37ce868",
+        "name": "consulta histórico",
+        "func": "msg.topic = \"SELECT ts, 'comando' AS tipo, acao || ' (' || status || ')' AS detalhe FROM comando UNION ALL SELECT ts, 'obstáculo', sensor || ' a ' || COALESCE(distancia_cm || ' cm', '?') FROM ocorrencia_obstaculo ORDER BY ts DESC LIMIT 20\";\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 370,
+        "y": 1070,
+        "wires": [
+            [
+                "ce7c01c41dc15560"
+            ]
+        ]
+    },
+    {
+        "id": "ce7c01c41dc15560",
+        "type": "sqlite",
+        "z": "5f81c6c2d37ce868",
+        "mydb": "967369098a7e0ff1",
+        "sqlquery": "msg.topic",
+        "sql": "",
+        "name": "SELECT histórico",
+        "x": 590,
+        "y": 1070,
+        "wires": [
+            [
+                "d1bcfa4c50a6fffe"
+            ]
+        ]
+    },
+    {
+        "id": "d1bcfa4c50a6fffe",
+        "type": "ui_template",
+        "z": "5f81c6c2d37ce868",
+        "group": "69039be7d3073f2a",
+        "name": "tabela do histórico",
+        "order": 2,
+        "width": 12,
+        "height": 8,
+        "format": "<table style=\"width:100%; font-size:13px\">\n  <tr><th align=\"left\">Data/hora</th><th align=\"left\">Tipo</th><th align=\"left\">Detalhe</th></tr>\n  <tr ng-repeat=\"r in msg.payload\">\n    <td>{{r.ts}}</td><td>{{r.tipo}}</td><td>{{r.detalhe}}</td>\n  </tr>\n</table>",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 820,
+        "y": 1070,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "66b7f865e5dbb77d",
+        "type": "comment",
+        "z": "5f81c6c2d37ce868",
+        "name": "Pra simular o esp32 (só para testes)",
+        "info": "Cada inject publica no broker como se fosse o ESP32.",
+        "x": 170,
+        "y": 1150,
+        "wires": []
+    },
+    {
+        "id": "f5ab50c22edc2efb",
+        "type": "inject",
+        "z": "5f81c6c2d37ce868",
+        "name": "telemetria",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "carrinho/telemetria/sensores",
+        "payload": "{\"t_ms\":125340,\"dist_cm\":34.2,\"angulo\":90,\"ir_esq\":0,\"ir_dir\":0}",
+        "payloadType": "json",
+        "x": 130,
+        "y": 1200,
+        "wires": [
+            [
+                "65a7bd07c1a55688"
+            ]
+        ]
+    },
+    {
+        "id": "42b902bf1fe16c42",
+        "type": "inject",
+        "z": "5f81c6c2d37ce868",
+        "name": "obstáculo",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "carrinho/evento/obstaculo",
+        "payload": "{\"t_ms\":126010,\"sensor\":\"ultrassonico\",\"dist_cm\":14.8,\"angulo\":90,\"cmd_id\":1730760000123,\"acao_tomada\":\"parada\"}",
+        "payloadType": "json",
+        "x": 130,
+        "y": 1245,
+        "wires": [
+            [
+                "65a7bd07c1a55688"
+            ]
+        ]
+    },
+    {
+        "id": "82cf9d2bce10b1a9",
+        "type": "inject",
+        "z": "5f81c6c2d37ce868",
+        "name": "estado FRENTE",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "carrinho/estado",
+        "payload": "{\"estado\":\"FRENTE\",\"vel\":80,\"rssi\":-58}",
+        "payloadType": "json",
+        "x": 130,
+        "y": 1290,
+        "wires": [
+            [
+                "65a7bd07c1a55688"
+            ]
+        ]
+    },
+    {
+        "id": "3fd0cb0072364bef",
+        "type": "inject",
+        "z": "5f81c6c2d37ce868",
+        "name": "status online",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "carrinho/status",
+        "payload": "online",
+        "payloadType": "str",
+        "x": 130,
+        "y": 1335,
+        "wires": [
+            [
+                "65a7bd07c1a55688"
+            ]
+        ]
+    },
+    {
+        "id": "65a7bd07c1a55688",
+        "type": "mqtt out",
+        "z": "5f81c6c2d37ce868",
+        "name": "publica no broker",
+        "topic": "",
+        "qos": "1",
+        "retain": "false",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "44faaa82481c34d5",
+        "x": 400,
+        "y": 1260,
+        "wires": []
+    },
+    {
+        "id": "9955fa99faaf5a08",
+        "type": "ui_button",
+        "z": "5f81c6c2d37ce868",
+        "name": "",
+        "group": "63a34443c27016be",
+        "order": 5,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "label": "Seguir linha",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "payload": "linha",
+        "payloadType": "str",
+        "topic": "",
+        "topicType": "str",
+        "x": 330,
+        "y": 260,
+        "wires": [
+            [
+                "375af9d1c47e8a16"
+            ]
+        ]
+    },
+    {
+        "id": "2d2bf2dbd2509013",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-dashboard": "3.6.6",
+            "node-red-node-sqlite": "2.0.1"
+        }
+    }
+]
